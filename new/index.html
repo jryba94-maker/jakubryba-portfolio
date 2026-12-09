@@ -77,11 +77,41 @@ html{scroll-padding-top:105px}.hero-content{padding-top:145px;padding-bottom:80p
 #portfolio-lug{scroll-margin-top:100px}
 @media(max-width:850px){.decision-grid{grid-template-columns:1fr}}
 </style>
+<style>
+.planner-story{padding:clamp(54px,8vw,100px) 0;background:#191e19;color:#fff}
+.planner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(26px,5vw,76px);align-items:start}
+.planner-story h2{font-size:clamp(32px,5vw,62px);line-height:1.04;letter-spacing:-.05em;margin-bottom:18px}
+.planner-story p{font-size:16px}
+.planner-example{background:#fff;color:#191e19;padding:clamp(18px,3vw,34px)}
+.planner-example .planner-caption{font-size:14px;font-weight:700;margin-bottom:14px}
+.planner-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 18px;padding:12px 0;border-block-start:1px solid #d8d8d3}
+.planner-example summary{cursor:pointer;font-weight:700;padding:12px 0;text-decoration:underline;text-underline-offset:4px}
+.planner-result{background:var(--accent);width:fit-content;padding:4px 10px;margin-bottom:10px;font-weight:750}
+@media(max-width:800px){.planner-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body><a class="skip-link" href="#start">Przejdź do treści</a><header class="site-header"><nav>
 <button aria-controls="navigation" aria-expanded="false" class="menu-toggle" type="button">Menu +</button><a class="brand" href="#start">JAKUB <span>RYBA</span></a>
 <div class="navlinks" id="navigation"><a href="#projekty">Usprawnienia</a><a href="#produkty">Produkty</a><a href="#droga">Doświadczenie</a><a data-track="cv" download="" href="/new/Jakub_Ryba_CV_Continuous_Improvement.pdf">CV ↓</a><a href="#kontakt">Kontakt</a></div>
-</nav></header><main id="start"><section aria-labelledby="hero-title" class="campaign-hero"><img alt="Cylinder magnetyczny na tle centrum obróbczego — realizacja produkcyjna" class="hero-photo" fetchpriority="high" height="1350" src="/new/media/cylinder-na-hali.webp" width="1800"/><div class="hero-shade"></div><div class="hero-content"><h1 id="hero-title">Co rozwijać?<br/><em>Co uprościć?</em></h1><div class="hero-bottom"><p>Jestem Jakub Ryba, Product Manager z doświadczeniem w konstrukcji i planowaniu produkcji. Zajmuję się tym, co dzieje się między decyzją o produkcie, jego wdrożeniem i zakupem przez klienta.</p><div class="hero-actions"><a class="action-primary" href="#decyzje">Zobacz trzy decyzje</a><a class="action-secondary" data-track="cv" download="" href="/new/Jakub_Ryba_CV_Continuous_Improvement.pdf">Pobierz CV ↓</a><a class="action-secondary" data-track="email" href="mailto:jryba.94@gmail.com">Porozmawiajmy ↗</a></div></div></div></section><div class="employer-band"><div class="wrap"><span class="band-label">DOŚWIADCZENIE ZBUDOWANE W PRODUKCJI</span><div class="employer-logos"><a href="https://www.lug.com.pl" rel="noopener" target="_blank"><img alt="LUG Light Factory" decoding="async" loading="lazy" src="/new/media/portfolio-asset-1.svg"/></a><a href="https://rotometal.pl" rel="noopener" target="_blank"><img alt="Rotometal" decoding="async" loading="lazy" src="/new/media/portfolio-asset-2.webp"/></a><a href="https://mbpneumatyka.com/pl" rel="noopener" target="_blank"><img alt="MB Pneumatyka" decoding="async" loading="lazy" src="/new/media/portfolio-asset-3.webp"/></a></div></div></div><section class="decision-section" id="decyzje" aria-labelledby="decision-title">
+</nav></header><main id="start"><section aria-labelledby="hero-title" class="campaign-hero"><img alt="Cylinder magnetyczny na tle centrum obróbczego — realizacja produkcyjna" class="hero-photo" fetchpriority="high" height="1350" src="/new/media/cylinder-na-hali.webp" width="1800"/><div class="hero-shade"></div><div class="hero-content"><h1 id="hero-title">Co możesz zrobić<br/><em>z tą informacją?</em></h1><div class="hero-bottom"><p>Jestem Jakub Ryba, Product Manager z doświadczeniem w konstrukcji i planowaniu produkcji. Projektuję narzędzia wokół decyzji, którą ktoś ma podjąć na hali, w zakupach albo przy doborze oświetlenia.</p><div class="hero-actions"><a class="action-primary" href="#decyzja-planisty">Zobacz przykład z produkcji</a><a class="action-secondary" data-track="cv" download="" href="/new/Jakub_Ryba_CV_Continuous_Improvement.pdf">Pobierz CV ↓</a><a class="action-secondary" data-track="email" href="mailto:jryba.94@gmail.com">Porozmawiajmy ↗</a></div></div></div></section><div class="employer-band"><div class="wrap"><span class="band-label">DOŚWIADCZENIE ZBUDOWANE W PRODUKCJI</span><div class="employer-logos"><a href="https://www.lug.com.pl" rel="noopener" target="_blank"><img alt="LUG Light Factory" decoding="async" loading="lazy" src="/new/media/portfolio-asset-1.svg"/></a><a href="https://rotometal.pl" rel="noopener" target="_blank"><img alt="Rotometal" decoding="async" loading="lazy" src="/new/media/portfolio-asset-2.webp"/></a><a href="https://mbpneumatyka.com/pl" rel="noopener" target="_blank"><img alt="MB Pneumatyka" decoding="async" loading="lazy" src="/new/media/portfolio-asset-3.webp"/></a></div></div></div><section class="planner-story" id="decyzja-planisty" aria-labelledby="planner-title">
+  <div class="wrap planner-grid">
+    <div>
+      <h2 id="planner-title">Co zrobić, gdy system pokazuje brak?</h2>
+      <p>W zleceniu brakowało gotowego elementu. Niżej w jego strukturze były jednak części potrzebne do wykonania tego elementu. Zaproponowałem trzeci stan dostępności, żeby planista widział, że może rozważyć produkcję.</p>
+    </div>
+    <div class="planner-example">
+      <p class="planner-caption">Przykładowy widok zlecenia</p>
+      <p class="planner-row"><strong>Gotowy element</strong><span>Brak na magazynie</span></p>
+      <details>
+        <summary>Sprawdź strukturę zlecenia</summary>
+        <p class="planner-row"><strong>Części do wykonania elementu</strong><span>Komplet dostępny</span></p>
+        <p class="planner-result">Dostępne do produkcji</p>
+        <p>Planista może sprawdzić termin wykonania elementu i zdecydować o uruchomieniu produkcji.</p>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="decision-section" id="decyzje" aria-labelledby="decision-title">
   <div class="wrap">
     <h2 id="decision-title">Trzy decyzje z mojej pracy.</h2>
     <div class="decision-grid">
