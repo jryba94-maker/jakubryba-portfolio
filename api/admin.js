@@ -6,13 +6,15 @@ const ADMIN_EMAIL = "jryba.94@gmail.com";
 async function authenticate(req) {
   const header = req.headers.authorization || "";
   const token = header.startsWith("Bearer ") ? header.slice(7) : null;
-  if (!token || !process.env.CLERK_SECRET_KEY) return null;
+  const nonProduction = ["preview", "development"].includes(process.env.VERCEL_ENV);
+  const secretKey = nonProduction ? process.env.CLERK_SECRET_KEY : process.env.PORTFOLIO_CLERK_SECRET_KEY;
+  if (!token || !secretKey) return null;
 
-  const claims = await verifyToken(token, { secretKey: process.env.CLERK_SECRET_KEY });
-  const client = createClerkClient({ secretKey: process.env.CLERK_SECRET_KEY });
+  const claims = await verifyToken(token, { secretKey });
+  const client = createClerkClient({ secretKey });
   const user = await client.users.getUser(claims.sub);
   const primary = user.emailAddresses.find((item) => item.id === user.primaryEmailAddressId);
-  return primary?.emailAddress?.toLowerCase() === ADMIN_EMAIL ? user : null;
+  return primary?.emailAddress?.toLowerCase() === ADMIN_EMAIL && primary.verification?.status === "verified" ? user : null;
 }
 
 function rangeFrom(req) {
